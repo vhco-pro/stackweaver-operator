@@ -126,4 +126,4 @@ make deploy IMG=ghcr.io/vhco-pro/stackweaver-operator:dev
 
 ## License
 
-Copyright 2026. Licensed under the [BSL 1.1](LICENSE).
+Copyright 2026. Licensed under the [Apache License 2.0](LICENSE).
