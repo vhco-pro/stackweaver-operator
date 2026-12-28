@@ -5,7 +5,7 @@ This document specifies the build pipeline, release process, and versioning stra
 ## Repository
 
 - **Repo**: `vhco-pro/stackweaver-operator`
-- **License**: BSL 1.1 (matches main platform)
+- **License**: [Apache-2.0](../../LICENSE)
 - **Primary branch**: `main`
 - **CI**: GitHub Actions
 
