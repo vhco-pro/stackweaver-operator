@@ -1,6 +1,8 @@
+<!-- Copyright 2026. -->
+
 # Stackweaver Runner Operator
 
-A Kubernetes operator that automatically manages [Stackweaver](https://github.com/michielvha/stackweaver) runner pods — scaling them up when jobs are pending and down when idle. Analogous to the [GitHub Actions Runner Controller (ARC)](https://github.com/actions/actions-runner-controller) but for Stackweaver's self-hosted runner infrastructure.
+A Kubernetes operator that automatically manages [Stackweaver](https://stackweaver.sh) runner pods, scaling them up when jobs are pending and down when idle. Analogous to the [GitHub Actions Runner Controller (ARC)](https://github.com/actions/actions-runner-controller) but for Stackweaver's self-hosted runner infrastructure.
 
 ## Features
 
@@ -123,7 +125,3 @@ make deploy IMG=ghcr.io/vhco-pro/stackweaver-operator:dev
 - [Design Plan](docs/PLAN.md) — high-level architecture and design decisions
 - [Specifications](docs/spec/) — detailed behavior specs for all components
 - [Implementation Plans](docs/implementation/) — phased implementation roadmap
-
-## License
-
-Copyright 2026. Licensed under the [Apache License 2.0](LICENSE).
