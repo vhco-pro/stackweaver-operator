@@ -2,6 +2,8 @@
 
 # Stackweaver Runner Operator
 
+[![License Apache-2.0](https://img.shields.io/badge/license-Apache%202.0-blue)](LICENSE)
+
 A Kubernetes operator that automatically manages [Stackweaver](https://stackweaver.sh) runner pods, scaling them up when jobs are pending and down when idle. Analogous to the [GitHub Actions Runner Controller (ARC)](https://github.com/actions/actions-runner-controller) but for Stackweaver's self-hosted runner infrastructure.
 
 ## Features
